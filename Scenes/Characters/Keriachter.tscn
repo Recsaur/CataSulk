@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dabxiwkwdi7dd"]
+
+[ext_resource type="Texture2D" uid="uid://bm4d8q4iglrbc" path="res://images/MSP_Manager.png" id="1_okc2i"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d7pgn"]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.065, 0, 0, 0, 0.065, 0, 0, 0, 0.065, 0.027862787, -0.1830984, 0)
+billboard = 1
+texture = ExtResource("1_okc2i")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_d7pgn")
